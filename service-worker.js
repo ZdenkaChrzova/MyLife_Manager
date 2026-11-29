@@ -1,16 +1,1 @@
-const CACHE='mylife-v1.2.9';
-const CORE=['./index.html','./styles.css?v=1.2.9','./app.js?v=1.2.9','./manifest.webmanifest','./icons/icon-48.png','./icons/icon-96.png','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png',...['documents','vehicles','properties','insurance','banking','investments','contracts','assets','activities','contacts','emergency','checks'].map(x=>`./icons/sections/${x}.png`)];
-self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
-self.addEventListener('message',event=>{if(event.data==='SKIP_WAITING')self.skipWaiting()});
-self.addEventListener('fetch',event=>{
- if(event.request.method!=='GET'||new URL(event.request.url).origin!==location.origin)return;
- if(event.request.mode==='navigate'){
-  event.respondWith(fetch(event.request,{cache:'no-store'}).then(response=>{if(response.ok)caches.open(CACHE).then(cache=>cache.put('./index.html',response.clone()));return response}).catch(()=>caches.match('./index.html')));
-  return;
- }
- event.respondWith(caches.match(event.request).then(cached=>{
-  const network=fetch(event.request,{cache:'no-store'}).then(response=>{if(response.ok)caches.open(CACHE).then(cache=>cache.put(event.request,response.clone()));return response}).catch(()=>cached);
-  return cached||network;
- }));
-});
+const CACHE='mylife-v1.2.10';const CORE=['./index.html','./styles.css?v=1.2.10','./app.js?v=1.2.10','./manifest.webmanifest','./icons/icon-48.png','./icons/icon-96.png','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png',...['documents','vehicles','properties','insurance','banking','investments','contracts','assets','activities','contacts','emergency','checks'].map(x=>`./icons/sections/${x}.png`)];self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;if(e.request.mode==='navigate'){e.respondWith(fetch(e.request,{cache:'no-store'}).then(r=>{if(r.ok)caches.open(CACHE).then(c=>c.put('./index.html',r.clone()));return r}).catch(()=>caches.match('./index.html')));return}e.respondWith(caches.match(e.request).then(cached=>cached||fetch(e.request,{cache:'no-store'}).then(r=>{if(r.ok)caches.open(CACHE).then(c=>c.put(e.request,r.clone()));return r})))})
