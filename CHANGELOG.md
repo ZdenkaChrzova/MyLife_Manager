@@ -1,4 +1,15 @@
 # Přehled změn
+## 1.0.5
+- horní bannery zarovnány s hlavním kontejnerem
+- kompaktnější rozměry banneru
+- zachováno dvouřádkové rozložení
+
+## 1.0.4
+- jednotný dvouřádkový horní banner na všech obrazovkách
+- logo aplikace na všech obrazovkách
+- návrat zpět přes logo se šipkou na vnitřních obrazovkách
+- kompaktní zarovnání podle dodaného vzoru
+
 ## 1.0.3
 - nové záhlaví MyLife Manager a Můj přehled aktiv
 - opraven přepínač vzhledu
