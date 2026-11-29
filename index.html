@@ -1,47 +1,6 @@
-<!doctype html>
-<html lang="cs">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#0b5fc6">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="apple-mobile-web-app-title" content="MyLife">
-  <meta name="description" content="Osobní přehled dokladů, majetku, smluv a financí">
-  <title>MyLife Manager</title>
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="icons/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="icons/icon-16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <header class="topbar">
-    <button id="backBtn" class="icon-btn hidden" aria-label="Zpět">‹</button>
-    <div><h1 id="pageTitle">Můj přehled</h1><p id="pageSubtitle">MyLife Manager</p></div>
-    <button id="themeBtn" class="icon-btn" aria-label="Změnit vzhled">◐</button>
-  </header>
-
-  <main id="app" class="app"></main>
-
-  <nav class="bottom-nav" aria-label="Hlavní navigace">
-    <button data-nav="home" class="active"><span>⌂</span>Přehled</button>
-    <button data-nav="terms"><span>◷</span>Termíny</button>
-    <button data-nav="search"><span>⌕</span>Hledat</button>
-    <button data-nav="settings"><span>⚙</span>Aplikace</button>
-  </nav>
-
-  <dialog id="modal">
-    <form method="dialog" id="recordForm">
-      <div class="modal-head"><h2 id="modalTitle">Nová položka</h2><button value="cancel" class="icon-btn">×</button></div>
-      <div id="formFields" class="form-grid"></div>
-      <div class="modal-actions"><button value="cancel" class="secondary">Zrušit</button><button id="saveBtn" value="default" class="primary">Uložit</button></div>
-    </form>
-  </dialog>
-
-  <input id="importFile" type="file" accept="application/json" hidden>
-  <div id="toast" role="status" aria-live="polite"></div>
-  <script src="app.js"></script>
-</body>
-</html>
+<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b5fc6"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="MyLife"><title>MyLife Manager</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/favicon.ico"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="stylesheet" href="styles.css?v=1.0.2"></head><body>
+<header><button id="back" class="icon hidden">‹</button><img id="appIcon" src="icons/icon-48.png" alt=""><div class="headtext"><div class="title"><h1 id="title">Můj přehled</h1><b id="version">v1.0.2</b></div><small id="subtitle">MyLife Manager</small></div><button id="theme" class="icon">◐</button></header>
+<main id="app"></main><nav><button data-view="home" class="active">⌂<span>Přehled</span></button><button data-view="terms">◷<span>Termíny</span></button><button data-view="search">⌕<span>Hledat</span></button><button data-view="settings">⚙<span>Aplikace</span></button></nav>
+<dialog id="editDialog"><form id="form" method="dialog"><div class="dlghead"><h2 id="formTitle">Nová položka</h2><button value="cancel" class="icon">×</button></div><div id="fields" class="grid"></div><div class="actions"><button value="cancel" class="secondary">Zrušit</button><button id="save" class="primary">Uložit</button></div></form></dialog>
+<dialog id="newsDialog" class="news"><div><img src="icons/icon-96.png" alt=""><small>CO JE NOVÉHO?</small><h2>Verze 1.0.2</h2><ul><li>Číslo verze na úvodní stránce.</li><li>Ikona aplikace před nadpisem Můj přehled.</li><li>Automatický přehled změn po instalaci nové verze.</li><li>Spolehlivější automatické načítání aktualizací.</li></ul><button id="newsClose" class="primary">Rozumím</button></div></dialog>
+<input id="importFile" type="file" accept="application/json" hidden><div id="toast"></div><script src="app.js?v=1.0.2"></script></body></html>
