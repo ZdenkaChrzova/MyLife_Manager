@@ -1,4 +1,11 @@
 # Přehled změn
+## 1.2.0
+- specifické formuláře pro každou evidenční sekci
+- jasně označená povinná pole a lokální validace
+- křížek a Zrušit zavírají formulář bez HTML validace
+- ochrana před zahozením rozepsaných změn
+- bankovní kódy podle číselníku ČNB 255 platného od 1. 10. 2026
+
 ## 1.1.1
 - transparentní PNG ikony bez obdélníkového podkladu
 - vyladěný kontrast pro světlý i tmavý režim

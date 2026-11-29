@@ -32,3 +32,6 @@
 
 /* v1.1.1: transparentni ikony pro svetly i tmavy rezim */
 .section-icon{background:transparent!important;mix-blend-mode:normal}.tile i{background:transparent!important}.cardicon{background:transparent!important;border:0!important}.tile .section-icon{filter:drop-shadow(0 2px 3px rgba(0,65,125,.10))}[data-theme=dark] .section-icon{filter:brightness(1.18) saturate(1.05) drop-shadow(0 3px 7px rgba(0,0,0,.35))}[data-theme=light] .section-icon{filter:saturate(1.02) drop-shadow(0 2px 3px rgba(0,65,125,.10))}
+
+/* v1.2.0: specificke formulare a validace */
+.required-note{margin:0 0 4px;color:var(--muted);font-size:12px}.required{color:var(--bad)}.field-error{display:none;margin-top:5px;color:var(--bad);font-size:11px}.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:var(--bad);box-shadow:0 0 0 2px color-mix(in srgb,var(--bad) 18%,transparent)}.field.invalid .field-error{display:block}#editDialog form{max-height:88vh;overflow:auto}.field input[type=checkbox]{width:auto;min-width:22px;height:22px}.field input[type=hidden]{display:none}
