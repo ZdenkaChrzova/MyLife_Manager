@@ -1,0 +1,12 @@
+{
+  "name":"MyLife Manager",
+  "short_name":"MyLife",
+  "description":"Osobní přehled dokladů, majetku, smluv a financí",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#eef5fc",
+  "theme_color":"#0b5fc6",
+  "lang":"cs",
+  "icons":[{"src":"icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
