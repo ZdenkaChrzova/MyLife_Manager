@@ -1,4 +1,7 @@
 # Přehled změn
+## 1.0.6
+- aktuální verze je v historii označena štítkem Nainstalováno
+
 ## 1.0.5
 - horní bannery zarovnány s hlavním kontejnerem
 - kompaktnější rozměry banneru
