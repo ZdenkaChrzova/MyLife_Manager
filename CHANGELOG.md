@@ -1,4 +1,9 @@
 # Přehled změn
+## 1.1.0
+- nová jednotná sada ikon pro všech 12 sekcí
+- sjednocené zobrazení ikon na dlaždicích, v seznamech a detailech
+- ikony přizpůsobené světlému a tmavému režimu
+
 ## 1.0.6
 - aktuální verze je v historii označena štítkem Nainstalováno
 
