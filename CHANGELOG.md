@@ -1,4 +1,10 @@
 # Přehled změn
+## 1.2.9
+- samostatný stav přečtení Co je nového pro web a mobilní PWA
+- otevření ve webovém Safari již nepotlačí okno v nainstalované aplikaci
+- verze se označí jako přečtená až po zavření okna
+- automatické okno nadále zobrazuje jen aktuální verzi
+
 ## 1.2.8
 - kontrola aktualizace při spuštění, návratu z pozadí a získání fokusu
 - automatické jednorázové načtení po aktivaci nového service workeru
