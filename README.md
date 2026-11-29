@@ -1,2 +1,2 @@
-# MyLife Manager 1.2.1
-Sjednocené datumové vstupy ve všech formulářích.
+# MyLife Manager 1.2.2
+Nahrajte celý obsah ZIP do kořene repozitáře GitHub Pages.
