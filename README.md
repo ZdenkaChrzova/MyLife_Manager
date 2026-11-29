@@ -1,2 +1,2 @@
-# MyLife Manager 1.2.0
-Specifické formuláře sekcí a číselník kódů bank ČNB 255.
+# MyLife Manager 1.2.1
+Sjednocené datumové vstupy ve všech formulářích.

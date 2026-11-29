@@ -1,4 +1,9 @@
 # Přehled změn
+## 1.2.1
+- datumové hodnoty zarovnány vlevo
+- výška a šířka datumových polí sjednocena s ostatními boxy
+- sjednoceno zobrazení na mobilních zařízeních a počítači
+
 ## 1.2.0
 - specifické formuláře pro každou evidenční sekci
 - jasně označená povinná pole a lokální validace
