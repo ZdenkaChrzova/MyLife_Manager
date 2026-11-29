@@ -1,4 +1,10 @@
 # Přehled změn
+## 1.2.5
+- horní banner vrácen do původního třísloupcového rozložení
+- tlačítko Zpět přesunuto mimo horní banner
+- odstraněna informativní věta pod tlačítkem Smazat
+- potvrzovací dialog před smazáním zůstává zachován
+
 ## 1.2.4
 - datumová pole a datumové hodnoty vždy zarovnány vlevo
 - obnoveny měna, kompletní nastavení, historie verzí a copyright
