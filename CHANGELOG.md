@@ -1,4 +1,10 @@
 # Přehled změn
+## 1.2.8
+- kontrola aktualizace při spuštění, návratu z pozadí a získání fokusu
+- automatické jednorázové načtení po aktivaci nového service workeru
+- navigace načítána přednostně ze sítě bez použití staré HTTP cache
+- staré aplikační cache se při aktivaci mažou
+
 ## 1.2.7
 - opravena nefunkční historie verzí na panelu Aplikace
 - historie na panelu Aplikace zobrazuje všechny verze

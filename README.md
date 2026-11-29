@@ -1,2 +1,2 @@
-# MyLife Manager 1.2.7
-Oprava historie verzí a okna Co je nového.
+# MyLife Manager 1.2.8
+Spolehlivější automatická aktualizace mobilní PWA.
