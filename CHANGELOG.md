@@ -1,6 +1,9 @@
 # Přehled změn
-## 1.0.2
-- číslo verze na úvodní stránce
-- ikona aplikace před nadpisem Můj přehled
-- automatické okno Co je nového po první aktualizaci
-- síťově preferované načítání a automatická obnova cache
+## 1.0.3
+- nové záhlaví MyLife Manager a Můj přehled aktiv
+- opraven přepínač vzhledu
+- historie verzí
+- přehlednější nastavení a zálohy
+- informace o poslední záloze
+- ochrana proti zoomu dvojklikem
+- copyright Zdeňka Chrzová
