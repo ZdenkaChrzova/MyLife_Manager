@@ -1,4 +1,11 @@
 # Přehled změn
+## 1.2.6
+- Zpět jako pátá pozice ve spodním panelu
+- větší mezera pod akcemi detailu
+- přepracované zobrazení historie verzí a křížku
+- omezení nechtěného zoomu při klepnutí
+- automatické Co je nového po změně verze
+
 ## 1.2.5
 - horní banner vrácen do původního třísloupcového rozložení
 - tlačítko Zpět přesunuto mimo horní banner

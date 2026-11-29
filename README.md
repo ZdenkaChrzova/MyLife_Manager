@@ -1,2 +1,2 @@
-# MyLife Manager 1.2.5
-Horní banner bez navigační šipky a čistší mazání.
+# MyLife Manager 1.2.6
+Mobilní navigace, historie verzí a oznámení aktualizace.
