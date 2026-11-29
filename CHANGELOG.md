@@ -1,4 +1,10 @@
 # Přehled změn
+## 1.2.7
+- opravena nefunkční historie verzí na panelu Aplikace
+- historie na panelu Aplikace zobrazuje všechny verze
+- automatické Co je nového po aktualizaci zobrazuje pouze aktuální verzi
+- odstraněna kolize názvu tlačítka a funkce historie
+
 ## 1.2.6
 - Zpět jako pátá pozice ve spodním panelu
 - větší mezera pod akcemi detailu

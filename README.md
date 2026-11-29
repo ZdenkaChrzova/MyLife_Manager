@@ -1,2 +1,2 @@
-# MyLife Manager 1.2.6
-Mobilní navigace, historie verzí a oznámení aktualizace.
+# MyLife Manager 1.2.7
+Oprava historie verzí a okna Co je nového.
