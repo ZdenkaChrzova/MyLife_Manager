@@ -1,4 +1,9 @@
 # Přehled změn
+## 1.1.1
+- transparentní PNG ikony bez obdélníkového podkladu
+- vyladěný kontrast pro světlý i tmavý režim
+- odstraněny světlé plochy kolem symbolů
+
 ## 1.1.0
 - nová jednotná sada ikon pro všech 12 sekcí
 - sjednocené zobrazení ikon na dlaždicích, v seznamech a detailech
