@@ -1,2 +1,2 @@
-# MyLife Manager 1.2.10
-Osobní doklady, jednotné názvy dokumentů a automatické termíny.
+# MyLife Manager 1.2.11
+Oprava tlačítka Přidat položku ve všech sekcích.

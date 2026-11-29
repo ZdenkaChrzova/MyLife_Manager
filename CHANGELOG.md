@@ -1,4 +1,9 @@
 # Přehled změn
+## 1.2.11
+- opraveno nefunkční tlačítko Přidat položku ve všech sekcích
+- odstraněna závislost na automatickém vytváření globální proměnné podle HTML id
+- zachovány úpravy osobních dokladů z verze 1.2.10
+
 ## 1.2.10
 - názvy dokumentů ve všech sekcích používají pole Název dokumentu
 - osobní doklady automaticky používají Platnost do pro kalendář
