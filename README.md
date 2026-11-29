@@ -1,2 +1,2 @@
-# MyLife Manager 1.2.2
-Nahrajte celý obsah ZIP do kořene repozitáře GitHub Pages.
+# MyLife Manager 1.2.3
+Oprava zarovnání horního banneru a tlačítka Přidat.
