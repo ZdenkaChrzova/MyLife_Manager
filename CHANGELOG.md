@@ -1,4 +1,10 @@
 # Přehled změn
+## 1.3.1
+- mobilní úvodní obrazovka opět zobrazuje dvě sekce v jednom řádku
+- obnoven blok Co je nového na obrazovce Aplikace
+- obnoven blok Informace o aplikaci s verzí a copyrightem
+- tyto informace budou nadále povinnou součástí každé verze
+
 ## 1.3.0
 - správa a import/export číselníků
 - nová sekce Hypotéky a úvěry
