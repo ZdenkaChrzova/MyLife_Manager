@@ -1,4 +1,12 @@
 # Přehled změn
+## 1.3.7
+- otestován import 48 institucí CERTIS v62
+- ověřeno 45 nových a 3 aktualizované instituce vůči výchozím datům
+- zachovány čtyřmístné kódy včetně počátečních nul
+- zachována interní ID aktualizovaných institucí
+- opraveno zrušení importu, které nyní nezmění data ani v paměti
+- zachováno a otestováno Co je nového, kompletní historie a copyright
+
 ## 1.3.6
 - vedle každého Export CSV je doplněn Import CSV
 - import podporuje CSV UTF-8 se středníkem a uvozovkami

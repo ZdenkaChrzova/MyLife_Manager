@@ -1,2 +1,2 @@
-# MyLife Manager 1.3.6
-Import CSV je dostupný u všech číselníků, které podporují export CSV.
+# MyLife Manager 1.3.7
+Otestovaný import institucí a bezpečné zrušení náhledu bez změny dat.
