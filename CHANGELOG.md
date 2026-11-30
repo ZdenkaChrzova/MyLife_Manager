@@ -1,4 +1,13 @@
 # Přehled změn
+## 1.3.5
+- všechny formuláře sekcí používají hodnoty z odpovídajících číselníků
+- záznamy ukládají interní ID typu produktu a instituce
+- existující textové vazby jsou při aktualizaci automaticky převedeny na ID
+- archivované hodnoty se nenabízejí u nových položek, ale zůstávají dostupné u uložených záznamů
+- finanční pravidla se automaticky přebírají z vybraného produktu
+- název pole částky se mění podle významu evidované částky
+- zachováno a otestováno Co je nového, kompletní historie a copyright
+
 ## 1.3.4
 - finanční skupina, souhrnná kategorie, strana, význam částky, způsob započítání a povaha produktu jsou řízené výběry
 - technické hodnoty byly nahrazeny českými popisy
