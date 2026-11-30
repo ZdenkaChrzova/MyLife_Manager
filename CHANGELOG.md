@@ -1,4 +1,10 @@
 # Přehled změn
+## 1.3.2
+- automatické Co je nového se zobrazí po každé aktualizaci
+- samostatné potvrzení přečtení pro web a nainstalovanou PWA
+- opraveno tlačítko Zobrazit kompletní historii verzí
+- přidána vydávací kontrola obou funkcí
+
 ## 1.3.1
 - mobilní úvodní obrazovka opět zobrazuje dvě sekce v jednom řádku
 - obnoven blok Co je nového na obrazovce Aplikace

@@ -1,2 +1,2 @@
-# MyLife Manager 1.3.1
-Mobilní dlaždice ve dvou sloupcích a obnovené informace aplikace.
+# MyLife Manager 1.3.2
+Oprava automatického Co je nového a kompletní historie verzí.
