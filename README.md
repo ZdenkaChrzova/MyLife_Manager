@@ -1,2 +1,2 @@
-# MyLife Manager 1.2.12
-Kompaktnější navigace a výraznější souhrn úvodní obrazovky.
+# MyLife Manager 1.2.13
+Seskupené termíny a jednodušší panel Aplikace.

@@ -1,4 +1,10 @@
 # Přehled změn
+## 1.2.13
+- odstraněno duplicitní nastavení vzhledu z panelu Aplikace
+- přepínání vzhledu zůstává v horním banneru
+- termíny jsou seskupeny podle sekcí
+- termíny jsou uvnitř sekcí chronologicky seřazeny
+
 ## 1.2.12
 - zmenšena výška spodního navigačního panelu
 - zvětšeny ikony a text spodní navigace
