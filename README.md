@@ -1,2 +1,2 @@
-# MyLife Manager 1.3.9
-Opravy importu institucí, odkazy na zdroje a okamžitá aktualizace počtů.
+# MyLife Manager 1.3.10
+Prázdný výchozí číselník bank a nový zdroj otevřených dat pojišťoven.
