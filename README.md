@@ -1,2 +1,2 @@
-# MyLife Manager 1.2.13
-Seskupené termíny a jednodušší panel Aplikace.
+# MyLife Manager 1.3.0
+Správa číselníků, hypotéky a úvěry, měny a finanční základ.
