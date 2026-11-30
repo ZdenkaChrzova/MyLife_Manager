@@ -1,4 +1,14 @@
 # Přehled změn
+## 1.3.8
+- Instituce přejmenovány na Bankovní instituce
+- nový číselník Pojišťovací instituce
+- sekce Pojištění používá výhradně pojišťovací instituce
+- ostatní finanční sekce používají bankovní instituce
+- oba číselníky podporují import a export CSV
+- doplněna pole Zdroj dat a Datum zdroje
+- duplicity pojišťoven se rozpoznávají podle IČO, jinak podle názvu
+- zachováno a otestováno Co je nového, kompletní historie a copyright
+
 ## 1.3.7
 - otestován import 48 institucí CERTIS v62
 - ověřeno 45 nových a 3 aktualizované instituce vůči výchozím datům
