@@ -1,2 +1,2 @@
-# MyLife Manager 1.3.5
-Napojení číselníků na sekce pomocí interních ID a automatické přebírání finančních pravidel.
+# MyLife Manager 1.3.6
+Import CSV je dostupný u všech číselníků, které podporují export CSV.

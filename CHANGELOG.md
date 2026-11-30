@@ -1,4 +1,14 @@
 # Přehled změn
+## 1.3.6
+- vedle každého Export CSV je doplněn Import CSV
+- import podporuje CSV UTF-8 se středníkem a uvozovkami
+- zachovává počáteční nuly bankovních kódů
+- kontroluje povinná pole a formát bankovního kódu
+- duplicity aktualizuje podle bankCode, code, currency + validFor nebo name
+- nové položky dostávají interní UUID
+- před uložením se zobrazí souhrn nových a aktualizovaných položek
+- zachováno a otestováno Co je nového, kompletní historie a copyright
+
 ## 1.3.5
 - všechny formuláře sekcí používají hodnoty z odpovídajících číselníků
 - záznamy ukládají interní ID typu produktu a instituce
