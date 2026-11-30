@@ -1,2 +1,2 @@
-# MyLife Manager 1.3.3
-Jednotné formuláře číselníků optimalizované pro mobil.
+# MyLife Manager 1.3.4
+Řízené finanční číselníky s českými hodnotami, migrací a kontrolou výpočtových pravidel.
