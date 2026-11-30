@@ -1,4 +1,10 @@
 # Přehled změn
+## 1.2.12
+- zmenšena výška spodního navigačního panelu
+- zvětšeny ikony a text spodní navigace
+- souhrnné boxy na úvodní obrazovce mají bílý podklad v obou režimech
+- čísla a popisky souhrnu jsou větší a tmavě modré
+
 ## 1.2.11
 - opraveno nefunkční tlačítko Přidat položku ve všech sekcích
 - odstraněna závislost na automatickém vytváření globální proměnné podle HTML id

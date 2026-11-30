@@ -1,2 +1,2 @@
-# MyLife Manager 1.2.11
-Oprava tlačítka Přidat položku ve všech sekcích.
+# MyLife Manager 1.2.12
+Kompaktnější navigace a výraznější souhrn úvodní obrazovky.
