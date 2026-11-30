@@ -2,3 +2,23 @@
 
 /* v1.3.1 - mobile two-column tiles */
 @media(max-width:560px){.tile{min-height:124px;padding:12px}.tile .section-icon{width:62px;height:48px}.tile h3{font-size:15px;line-height:1.2}.tile .muted{font-size:11px}}
+
+/* v1.3.3 - unified catalogue mini-screen */
+.mini-dialog{width:min(620px,calc(100% - 18px));height:auto;max-height:92vh}
+.mini-dialog form{padding:18px;max-height:92vh;overflow:auto}
+.mini-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px}
+.mini-form .field{margin:0;min-width:0}
+.mini-form .full{grid-column:1/-1}
+.mini-form input[type=checkbox]{width:24px;height:24px}
+.field-error{display:block;color:var(--bad);font-size:11px;margin-top:3px}
+.invalid input,.invalid select,.invalid textarea{border-color:var(--bad)}
+body.modal-open nav{visibility:hidden}
+@media(max-width:560px){
+ .mini-dialog{width:calc(100% - 8px);height:96vh;max-height:96vh;border-radius:16px}
+ .mini-dialog form{height:96vh;max-height:96vh;padding:14px;display:flex;flex-direction:column}
+ .mini-form{grid-template-columns:1fr;gap:9px}
+ .mini-form .full{grid-column:auto}
+ .mini-dialog .actions{position:sticky;bottom:-14px;background:var(--card);padding:11px 0 14px;margin-top:auto}
+ .mini-dialog .actions button{flex:1;min-height:44px}
+ .mini-dialog .dlghead{position:sticky;top:-14px;background:var(--card);z-index:2;padding:8px 0}
+}

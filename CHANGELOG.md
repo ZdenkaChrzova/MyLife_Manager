@@ -1,4 +1,11 @@
 # Přehled změn
+## 1.3.3
+- všechny číselníky používají jeden souhrnný formulář
+- odstraněna postupná systémová okna a potvrzování jednotlivých polí
+- instituce, produkty, měny a kurzy mají vlastní odpovídající pole
+- formuláře číselníků jsou optimalizované pro mobilní zobrazení
+- zachována automatická kontrola Co je nového a kompletní historie
+
 ## 1.3.2
 - automatické Co je nového se zobrazí po každé aktualizaci
 - samostatné potvrzení přečtení pro web a nainstalovanou PWA

@@ -1,2 +1,2 @@
-# MyLife Manager 1.3.2
-Oprava automatického Co je nového a kompletní historie verzí.
+# MyLife Manager 1.3.3
+Jednotné formuláře číselníků optimalizované pro mobil.
