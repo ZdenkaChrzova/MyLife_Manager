@@ -1,6 +1,7 @@
 # Přehled změn
-## 1.3.11
-- přímý import evropského CSV pojišťoven
-- propojení názvu banky a kódu banky
-- rozšířené formuláře bank, pojištění a investic
+## 1.3.12
+- nový číselník Finanční instituce a správci
+- Generali penzijní společnost v novém číselníku
+- investice používají nový číselník poskytovatelů
+- doplněny platební údaje příspěvků
 - zachováno Co je nového a historie verzí

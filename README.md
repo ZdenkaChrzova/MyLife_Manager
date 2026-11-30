@@ -1,2 +1,2 @@
-# MyLife Manager 1.3.11
-Přímý import CSV pojišťoven a rozšířené finanční formuláře.
+# MyLife Manager 1.3.12
+Finanční instituce a platební údaje penzijních produktů.
