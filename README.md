@@ -1,2 +1,3 @@
-# MyLife Manager 1.3.17
-Datumy dd.mm.rrrr a nové mobilní produktové karty.
+## MyLife Manager 1.3.18
+
+Termíny podle nastavitelného předstihu 7, 30, 60 nebo 90 dní.
