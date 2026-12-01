@@ -3,3 +3,5 @@
 .catalog-source{margin:-2px 0 14px;padding:10px 12px;border-radius:11px;background:var(--soft);color:var(--muted);font-size:13px}.catalog-source a{color:var(--blue);font-weight:700;overflow-wrap:anywhere}
 
 input[type=date]{text-align:left!important;direction:ltr}input[type=date]::-webkit-date-and-time-value{text-align:left!important}.numeric-input{text-align:left;font-variant-numeric:tabular-nums}nav button.active{color:var(--blue)}
+
+.term-section{margin:0 0 22px}.term-section>h2{display:flex;align-items:center;gap:8px;margin:12px 0 9px}.term-section>h2 .section-icon{width:42px;height:34px}.term-section>h2 .badge{margin-left:auto}.term-date{margin-top:5px;color:var(--blue);font-weight:800;font-variant-numeric:tabular-nums}

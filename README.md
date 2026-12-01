@@ -1,2 +1,2 @@
-# MyLife Manager 1.3.15
-Oprava starších finančních dat a obrazovky Aplikace.
+# MyLife Manager 1.3.16
+Obnovené seskupení termínů podle sekcí.

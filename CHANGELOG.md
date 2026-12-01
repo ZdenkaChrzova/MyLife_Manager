@@ -1,6 +1,6 @@
 # Přehled změn
-## 1.3.15
-- opraven pád souhrnu při chybějícím poli side
-- starší finanční produkty dostanou chybějící pravidla
-- neúplné produkty nezablokují stránku Aplikace ani JSON zálohu
-- neplatný kurz se přeskočí a zobrazí upozornění
+## 1.3.16
+- termíny jsou znovu seskupené podle sekcí
+- každá sekce má vlastní nadpis, ikonu a počet termínů
+- položky jsou seřazené podle nejbližšího data
+- zahrnuta pole platnosti, konec fixace, příští platba, výročí a datum hodnoty
