@@ -1,7 +1,6 @@
 # Přehled změn
-## 1.3.14
-- opraveno otevření záložky Aplikace na iOS
-- odstraněna závislost na implicitních globálních HTML prvcích
-- datumová pole zarovnána vlevo
-- číselné hodnoty oddělují tisíce mezerou
-- identifikátory jako účty, IČO a variabilní symboly zůstávají beze změny
+## 1.3.15
+- opraven pád souhrnu při chybějícím poli side
+- starší finanční produkty dostanou chybějící pravidla
+- neúplné produkty nezablokují stránku Aplikace ani JSON zálohu
+- neplatný kurz se přeskočí a zobrazí upozornění
