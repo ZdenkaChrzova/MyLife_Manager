@@ -1,6 +1,7 @@
 # Přehled změn
-## 1.3.16
-- termíny jsou znovu seskupené podle sekcí
-- každá sekce má vlastní nadpis, ikonu a počet termínů
-- položky jsou seřazené podle nejbližšího data
-- zahrnuta pole platnosti, konec fixace, příští platba, výročí a datum hodnoty
+## 1.3.17
+- všechny datumy se zobrazují jako dd.mm.rrrr
+- datumová pole přijímají dd.mm.rrrr a interně se ukládají jako ISO
+- finanční karty zobrazují instituci, název/držitele, produkt a částku v měně
+- částky používají oddělovače tisíců
+- mobilní typografie a zalamování byly upraveny proti přetékání
