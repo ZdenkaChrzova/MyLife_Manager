@@ -1,3 +1,3 @@
-### MyLife Manager 1.3.20
+#### MyLife Manager 1.3.21
 
-Funkční kurzovní lístek ČNB, aktualizace kurzů a kontrola finančních sekcí. Kurzy i finanční souhrny se zobrazují na dvě desetinná místa.
+Opravené načítání kurzů ČNB na GitHub Pages pomocí přímého přístupu a záložních CORS cest.
