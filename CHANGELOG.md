@@ -1,7 +1,8 @@
 # Přehled změn
-## 1.3.18
-- volba upozornění 7, 30, 60 nebo 90 dní v Servisu
-- výchozí hodnota 30 dní
-- zobrazení prošlých a blížících se termínů
-- data zůstatku, ocenění a aktualizace nejsou termíny
-- na kartě je uveden počet dní do termínu nebo po termínu
+## 1.3.19
+- české názvy starších polí ve všech detailech
+- všechna datumová pole jako dd.mm.rrrr
+- dokumentové URL jako tlačítko Otevřít dokument
+- termíny vozidel: STK, emise, olej, servis, pojištění, pneumatiky a dálniční známka
+- jeden záznam může zobrazit více termínů
+- termíny záruk, revizí, smluv a splatností

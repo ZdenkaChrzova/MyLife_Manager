@@ -1,3 +1,3 @@
-## MyLife Manager 1.3.18
+## MyLife Manager 1.3.19
 
-Termíny podle nastavitelného předstihu 7, 30, 60 nebo 90 dní.
+Datumy, odkazy na dokumenty a termíny opravené ve všech sekcích.
