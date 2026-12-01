@@ -1,7 +1,6 @@
 # Přehled změn
-## 1.3.12
-- nový číselník Finanční instituce a správci
-- Generali penzijní společnost v novém číselníku
-- investice používají nový číselník poskytovatelů
-- doplněny platební údaje příspěvků
-- zachováno Co je nového a historie verzí
+## 1.3.13
+- obnovena obrazovka Aplikace a JSON záloha
+- bezpečné napojení tlačítek bez globálních ID
+- české názvy polí v detailech
+- skryté interní identifikátory a metadata

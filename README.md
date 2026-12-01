@@ -1,2 +1,2 @@
-# MyLife Manager 1.3.12
-Finanční instituce a platební údaje penzijních produktů.
+# MyLife Manager 1.3.13
+Oprava obrazovky Aplikace, záloh a detailů položek.
