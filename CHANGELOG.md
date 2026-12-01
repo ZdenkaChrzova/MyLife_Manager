@@ -1,8 +1,8 @@
 # Přehled změn
-## 1.3.19
-- české názvy starších polí ve všech detailech
-- všechna datumová pole jako dd.mm.rrrr
-- dokumentové URL jako tlačítko Otevřít dokument
-- termíny vozidel: STK, emise, olej, servis, pojištění, pneumatiky a dálniční známka
-- jeden záznam může zobrazit více termínů
-- termíny záruk, revizí, smluv a splatností
+## 1.3.20
+- tlačítko Aktualizovat kurzy
+- načtení aktuálních kurzů z denního API ČNB
+- kurz ukládán a zobrazován za jednu jednotku měny
+- kurzy a finanční souhrny na dvě desetinná místa
+- vazby na Banky a účty, Investice a spoření, Hypotéky a úvěry a započítávané Pojištění
+- při chybě zůstanou poslední uložené kurzy

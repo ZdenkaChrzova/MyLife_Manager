@@ -1,3 +1,3 @@
-## MyLife Manager 1.3.19
+### MyLife Manager 1.3.20
 
-Datumy, odkazy na dokumenty a termíny opravené ve všech sekcích.
+Funkční kurzovní lístek ČNB, aktualizace kurzů a kontrola finančních sekcí. Kurzy i finanční souhrny se zobrazují na dvě desetinná místa.

@@ -11,3 +11,5 @@ input[type=date]{text-align:left!important;direction:ltr}input[type=date]::-webk
 .term-window{margin:0 0 12px;padding:10px 12px;border-radius:11px;background:var(--soft)}.term-status{margin-top:3px;font-size:12px;font-weight:700;color:var(--muted)}.term-status.overdue{color:var(--bad)}
 
 .detail{min-width:0}.detail strong,.detail a{overflow-wrap:anywhere;word-break:break-word}.document-link{display:inline-block;color:var(--blue);text-decoration:none;padding:7px 10px;border-radius:9px;background:var(--soft)}.term-kind{margin-top:5px;font-size:13px;font-weight:800}.term-status.overdue{color:var(--bad)}
+
+.rate-list{display:grid;gap:8px;margin:12px 0}.rate-row{padding:10px 12px;border-radius:12px;background:var(--soft)}.rate-row strong,.rate-row small{display:block}.rate-row small{margin-top:3px;color:var(--muted)}.rate-sync{margin:8px 0 0}.toolbar button:disabled{opacity:.6}
