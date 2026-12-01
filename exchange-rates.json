@@ -1,1 +1,192 @@
-{"rates":[{"validFor":"2026-11-30","amount":1,"currencyCode":"EUR","rate":24.410},{"validFor":"2026-11-30","amount":1,"currencyCode":"PLN","rate":5.454},{"validFor":"2026-11-30","amount":1,"currencyCode":"CZK","rate":1}],"source":"ČNB","generatedAt":"2026-11-30T14:45:00+01:00"}
+{
+  "rates": [
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "AUD",
+      "rate": 14.868
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "BRL",
+      "rate": 4.056
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "CNY",
+      "rate": 3.353
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "DKK",
+      "rate": 3.269
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "EUR",
+      "rate": 24.435
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 100,
+      "currencyCode": "PHP",
+      "rate": 35.011
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "HKD",
+      "rate": 2.85
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 100,
+      "currencyCode": "INR",
+      "rate": 23.993
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1000,
+      "currencyCode": "IDR",
+      "rate": 1.22
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 100,
+      "currencyCode": "ISK",
+      "rate": 17.81
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "ILS",
+      "rate": 6.737
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 100,
+      "currencyCode": "JPY",
+      "rate": 13.983
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "ZAR",
+      "rate": 1.286
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "CAD",
+      "rate": 15.656
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 100,
+      "currencyCode": "KRW",
+      "rate": 1.671
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 100,
+      "currencyCode": "HUF",
+      "rate": 6.608
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "MYR",
+      "rate": 5.412
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "MXN",
+      "rate": 1.143
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "XDR",
+      "rate": 29.937
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "NOK",
+      "rate": 2.288
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "NZD",
+      "rate": 12.221
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "PLN",
+      "rate": 5.468
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "RON",
+      "rate": 4.573
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "SGD",
+      "rate": 17.297
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "SEK",
+      "rate": 2.18
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "CHF",
+      "rate": 26.673
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 100,
+      "currencyCode": "THB",
+      "rate": 65.73
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 100,
+      "currencyCode": "TRY",
+      "rate": 43.935
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "USD",
+      "rate": 22.312
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "GBP",
+      "rate": 29.261
+    },
+    {
+      "validFor": "2026-11-27",
+      "amount": 1,
+      "currencyCode": "CZK",
+      "rate": 1
+    }
+  ],
+  "source": "ČNB",
+  "generatedAt": "2026-11-29T17:32:40+01:00"
+}
