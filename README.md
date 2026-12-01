@@ -1,3 +1,3 @@
-#### MyLife Manager 1.3.23
+#### MyLife Manager 1.3.24
 
-Samostatná stránka Finance v dolní navigaci se souhrnem bankovních produktů podle měn, investic, penzijních produktů, aktiv, pasiv a čisté finanční pozice.
+Všechna datumová pole znovu otevírají systémový kalendář. Datum se zobrazuje podle českého prostředí a pole zůstávají zarovnaná vlevo.
