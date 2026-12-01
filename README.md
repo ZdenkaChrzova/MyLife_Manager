@@ -1,3 +1,3 @@
-#### MyLife Manager 1.3.22
+#### MyLife Manager 1.3.23
 
-Kurzy se načítají z lokálního souboru na GitHub Pages a automaticky aktualizují přes GitHub Actions. Přepočet funguje pro libovolnou základní měnu včetně EUR.
+Samostatná stránka Finance v dolní navigaci se souhrnem bankovních produktů podle měn, investic, penzijních produktů, aktiv, pasiv a čisté finanční pozice.
