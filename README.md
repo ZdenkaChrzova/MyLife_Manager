@@ -1,3 +1,3 @@
-#### MyLife Manager 1.3.21
+#### MyLife Manager 1.3.22
 
-Opravené načítání kurzů ČNB na GitHub Pages pomocí přímého přístupu a záložních CORS cest.
+Kurzy se načítají z lokálního souboru na GitHub Pages a automaticky aktualizují přes GitHub Actions. Přepočet funguje pro libovolnou základní měnu včetně EUR.

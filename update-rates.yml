@@ -1,0 +1,32 @@
+name: Aktualizace kurzu CNB
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '45 13 * * 1-5'
+    - cron: '45 14 * * 1-5'
+permissions:
+  contents: write
+jobs:
+  update-rates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stahnout kurzovni listek CNB
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          url='https://api.cnb.cz/cnbapi/exrates/daily?lang=CZ'
+          with urllib.request.urlopen(url, timeout=30) as r:
+              data=json.load(r)
+          data['rates'].append({'validFor':data['rates'][0]['validFor'],'amount':1,'currencyCode':'CZK','rate':1})
+          data['source']='CNB'
+          with open('exchange-rates.json','w',encoding='utf-8') as f:
+              json.dump(data,f,ensure_ascii=False,separators=(',',':'))
+          PY
+      - name: Ulozit zmeny
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add exchange-rates.json
+          git diff --cached --quiet || git commit -m "Aktualizace kurzu CNB"
+          git push
