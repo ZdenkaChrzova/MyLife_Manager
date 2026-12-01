@@ -1,6 +1,7 @@
 # Přehled změn
-## 1.3.13
-- obnovena obrazovka Aplikace a JSON záloha
-- bezpečné napojení tlačítek bez globálních ID
-- české názvy polí v detailech
-- skryté interní identifikátory a metadata
+## 1.3.14
+- opraveno otevření záložky Aplikace na iOS
+- odstraněna závislost na implicitních globálních HTML prvcích
+- datumová pole zarovnána vlevo
+- číselné hodnoty oddělují tisíce mezerou
+- identifikátory jako účty, IČO a variabilní symboly zůstávají beze změny
