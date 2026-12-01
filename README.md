@@ -1,3 +1,3 @@
-#### MyLife Manager 1.3.25
+#### MyLife Manager 1.3.26
 
-Doplněn zdroj ČNB JERRS u číselníku Finanční instituce a správci a přiložen importní CSV soubor.
+Do importního číselníku Finanční instituce a správci doplněny Česká spořitelna, a.s. a Erste Asset Management GmbH, pobočka Česká republika.
