@@ -1,13 +1,14 @@
 'use strict';
 
-const CACHE_VERSION = 'mylife-v1.5.3-1';
+const CACHE_VERSION = 'mylife-v1.5.4-1';
 const APP_SHELL = [
   './',
   './index.html',
   './app.js',
   './styles.css',
   './manifest.json',
-  './exchange-rates.json'
+  './exchange-rates.json',
+  './icons/sections/checks.png'
 ];
 
 self.addEventListener('install', event => {
