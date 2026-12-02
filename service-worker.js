@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_VERSION = 'mylife-v1.5.2-1';
+const CACHE_VERSION = 'mylife-v1.5.3-1';
 const APP_SHELL = [
   './',
   './index.html',

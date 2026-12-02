@@ -21,3 +21,5 @@ input[type=date],.date-input{text-align:left!important;direction:ltr!important;f
 body.app-locked>header,body.app-locked>main,body.app-locked>nav{filter:blur(8px);pointer-events:none;user-select:none}.lock-dialog{width:min(390px,calc(100% - 24px));height:auto;max-height:none}.lock-dialog::backdrop{background:#071426f2}.lock-dialog form{height:auto;max-height:none;padding:24px}.lock-brand{text-align:center;margin-bottom:20px}.lock-brand img{width:76px;height:76px;border-radius:20px}.lock-brand h2{margin:10px 0 2px}.lock-brand p{margin:0;color:var(--muted)}.lock-submit{width:100%;margin-top:8px;min-height:46px}.lock-error{min-height:22px;color:var(--bad);font-weight:700;text-align:center}.lock-actions{margin-top:12px}.lock-dialog input{font-size:24px;letter-spacing:.28em;text-align:center;font-variant-numeric:tabular-nums}
 
 details.finance-section summary{cursor:pointer;padding:4px 0;color:var(--text)}details.finance-section[open] summary{margin-bottom:10px}.currency-detail{margin-top:8px}
+
+.calendar-button{margin-top:8px;padding:8px 10px;background:var(--blue);color:#fff;font-size:12px}.calendar-button:active{transform:translateY(1px)}
