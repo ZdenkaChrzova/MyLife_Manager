@@ -54,3 +54,14 @@ details.finance-section summary{cursor:pointer;padding:4px 0;color:var(--text)}d
 
 /* v1.7.0 hotfix - kompaktni investicni boxy */
 .graph-metrics.investment{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}.graph-metrics.investment>.combined-metric{padding:14px;border-radius:16px;background:var(--soft);min-width:0}.combined-metric h3{margin:0 0 10px;font-size:14px;color:var(--muted)}.compact-metric{padding:0!important;background:transparent!important}.compact-metric+.compact-metric{margin-top:12px;padding-top:12px!important;border-top:1px solid var(--line)}.compact-metric small,.compact-metric strong{display:block}.compact-metric strong{margin-top:2px;font-size:17px;line-height:1.2;overflow-wrap:anywhere}.graph-metrics.investment>.performance-metric{grid-column:1/-1}.performance-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.performance-grid .compact-metric+.compact-metric{margin:0;padding:0 0 0 18px!important;border-top:0;border-left:1px solid var(--line)}@media(max-width:560px){.graph-metrics.investment{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.graph-metrics.investment>.combined-metric{padding:10px}.combined-metric h3{font-size:12px;margin-bottom:8px}.compact-metric small{font-size:10px;line-height:1.2}.compact-metric strong{font-size:13px}.compact-metric+.compact-metric{margin-top:9px;padding-top:9px!important}.performance-grid{gap:10px}.performance-grid .compact-metric+.compact-metric{padding-left:10px!important}}@media(max-width:360px){.graph-metrics.investment{grid-template-columns:1fr}.graph-metrics.investment>.performance-metric{grid-column:1}}
+
+/* v1.7.0 hotfix - datum osy na dvou radcich */
+.value-chart .chart-date{font-weight:700}.value-chart .chart-date tspan:last-child{font-weight:500;fill:var(--muted)}
+
+/* v1.7.0 hotfix - cesky format data osy */
+.value-chart .chart-date{font-size:11px;font-weight:600}
+@media(max-width:560px){.value-chart .chart-date{font-size:9px}}
+
+/* v1.7.0 hotfix - svisla data osy */
+.value-chart .chart-date{font-size:11px;font-weight:600}
+@media(max-width:560px){.value-chart .chart-date{font-size:10px}}

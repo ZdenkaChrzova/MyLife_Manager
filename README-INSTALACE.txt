@@ -1,15 +1,18 @@
-MyLife Manager v1.7.0 - kompaktní investiční boxy
+MyLife Manager v1.7.1
 
-Výchozí verze: funkční v1.7.0 se zvětšením grafu
-Změněné soubory: app.js, index.html, styles.css, service-worker.js
+Výchozí verze: 1.7.0
+Nová verze: 1.7.1
+Změněné soubory: app.js, index.html, service-worker.js
+Soubor styles.css je přiložen kompletní, jeho obsah se proti poslední variantě nemění.
 
-Upraveno:
-- první vložená částka a první hodnota investice jsou v jednom boxu,
-- aktuálně vloženo a aktuální hodnota investice jsou v druhém boxu,
-- změna od začátku a výnos / rozdíl jsou ve společném boxu přes celou šířku,
-- zachováno zvětšení grafu a kompletní grafický přehled Finance,
-- PWA cache mylife-v1.7.0-5.
+Změny:
+- datum v grafu se zobrazuje jako 1.12.2026 bez mezer,
+- zachováno otočení data o 90 stupňů,
+- doplněna verze 1.7.1 do historie Co je nového,
+- aktualizovány odkazy na app.js a styles.css,
+- PWA cache zvýšena na mylife-v1.7.1-1.
 
-Před instalací vytvořte JSON zálohu. Na GitHubu nahraďte všechny čtyři změněné soubory. Ostatní soubory ponechte beze změny.
+Na GitHubu nahraďte app.js, index.html, styles.css a service-worker.js.
+Ostatní soubory ponechte beze změny.
 
-GitHub popisek: v1.7.0 Kompaktní investiční boxy
+GitHub popisek: v1.7.1 Datum grafu bez mezer
