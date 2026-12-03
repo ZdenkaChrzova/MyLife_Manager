@@ -1,14 +1,15 @@
-MyLife Manager v1.7.0 - čitelná data a zvětšení grafu
+MyLife Manager v1.7.0 - kompaktní investiční boxy
 
-Výchozí verze: funkční v1.7.0 s grafickým přehledem Finance
+Výchozí verze: funkční v1.7.0 se zvětšením grafu
 Změněné soubory: app.js, index.html, styles.css, service-worker.js
 
-Opraveno:
-- datum v ose grafu se zobrazuje odděleně jako DD / MM / RR,
-- přidáno tlačítko Zvětšit graf a celoobrazovkové zobrazení,
-- povoleno také standardní přiblížení stránky gestem,
-- PWA cache mylife-v1.7.0-4.
+Upraveno:
+- první vložená částka a první hodnota investice jsou v jednom boxu,
+- aktuálně vloženo a aktuální hodnota investice jsou v druhém boxu,
+- změna od začátku a výnos / rozdíl jsou ve společném boxu přes celou šířku,
+- zachováno zvětšení grafu a kompletní grafický přehled Finance,
+- PWA cache mylife-v1.7.0-5.
 
 Před instalací vytvořte JSON zálohu. Na GitHubu nahraďte všechny čtyři změněné soubory. Ostatní soubory ponechte beze změny.
 
-GitHub popisek: v1.7.0 Zvětšení grafu a čitelná data
+GitHub popisek: v1.7.0 Kompaktní investiční boxy
