@@ -1,0 +1,140 @@
+name: Update CNB exchange rates
+
+on:
+  schedule:
+    # 14:10 UTC = 15:10 CET / 16:10 CEST, after the CNB daily publication.
+    - cron: '10 14 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-cnb-exchange-rates
+  cancel-in-progress: false
+
+jobs:
+  update-rates:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Download and validate CNB rates
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import tempfile
+          import urllib.request
+          from datetime import datetime, timezone
+
+          url = 'https://api.cnb.cz/cnbapi/exrates/daily?lang=CZ'
+          request = urllib.request.Request(
+              url,
+              headers={
+                  'Accept': 'application/json',
+                  'User-Agent': 'MyLife-Manager-GitHub-Action/1.0',
+              },
+          )
+
+          with urllib.request.urlopen(request, timeout=30) as response:
+              if response.status != 200:
+                  raise RuntimeError(f'CNB API returned HTTP {response.status}')
+              incoming = json.load(response)
+
+          rates = incoming.get('rates')
+          if not isinstance(rates, list) or not rates:
+              raise RuntimeError('CNB response does not contain a non-empty rates list')
+
+          required_fields = {'validFor', 'amount', 'currencyCode', 'rate'}
+          normalized = []
+          seen = set()
+
+          for item in rates:
+              if not required_fields.issubset(item):
+                  raise RuntimeError(f'Incomplete rate item: {item!r}')
+
+              code = str(item['currencyCode']).upper()
+              amount = item['amount']
+              rate = item['rate']
+
+              if code in seen:
+                  raise RuntimeError(f'Duplicate currency in CNB response: {code}')
+              if not isinstance(amount, (int, float)) or amount <= 0:
+                  raise RuntimeError(f'Invalid amount for {code}: {amount!r}')
+              if not isinstance(rate, (int, float)) or rate <= 0:
+                  raise RuntimeError(f'Invalid rate for {code}: {rate!r}')
+
+              seen.add(code)
+              normalized.append({
+                  'validFor': item['validFor'],
+                  'amount': amount,
+                  'currencyCode': code,
+                  'rate': rate,
+              })
+
+          for required_code in ('EUR', 'USD'):
+              if required_code not in seen:
+                  raise RuntimeError(f'Missing required currency: {required_code}')
+
+          valid_dates = {item['validFor'] for item in normalized}
+          if len(valid_dates) != 1:
+              raise RuntimeError(f'Inconsistent validFor dates: {sorted(valid_dates)}')
+
+          normalized.append({
+              'validFor': next(iter(valid_dates)),
+              'amount': 1,
+              'currencyCode': 'CZK',
+              'rate': 1,
+          })
+
+          output = {
+              'rates': normalized,
+              'source': 'CNB',
+              'generatedAt': datetime.now(timezone.utc).isoformat(timespec='seconds'),
+          }
+
+          target = 'exchange-rates.json'
+          directory = os.path.dirname(target) or '.'
+          fd, temporary = tempfile.mkstemp(prefix='.exchange-rates-', suffix='.json', dir=directory)
+          try:
+              with os.fdopen(fd, 'w', encoding='utf-8') as file:
+                  json.dump(output, file, ensure_ascii=False, indent=2)
+                  file.write('\n')
+              os.replace(temporary, target)
+          finally:
+              if os.path.exists(temporary):
+                  os.remove(temporary)
+
+          print(f'Prepared {len(normalized)} rates valid for {next(iter(valid_dates))}.')
+          PY
+
+      - name: Verify generated JSON
+        shell: bash
+        run: |
+          python -m json.tool exchange-rates.json > /dev/null
+          grep -q '"currencyCode": "EUR"' exchange-rates.json
+          grep -q '"currencyCode": "USD"' exchange-rates.json
+          grep -q '"currencyCode": "CZK"' exchange-rates.json
+
+      - name: Commit updated rates
+        shell: bash
+        run: |
+          if git diff --quiet -- exchange-rates.json; then
+            echo 'Exchange rates are already up to date.'
+            exit 0
+          fi
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add exchange-rates.json
+          git commit -m 'chore: update CNB exchange rates'
+          git push
