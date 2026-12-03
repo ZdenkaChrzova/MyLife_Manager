@@ -1,12 +1,11 @@
-MyLife Manager v1.6.0
+MyLife Manager v1.6.0 - oprava ovladani dlazdic
 
-Výchozí verze: 1.5.4
-Změněné soubory: app.js, index.html, styles.css, service-worker.js
+Nahraďte na GitHubu soubory:
+- index.html
+- styles.css
+- service-worker.js
 
-Instalace:
-1. Před nasazením vytvořte JSON zálohu dat.
-2. Nahraďte na GitHubu všechny čtyři soubory soubory z tohoto balíčku.
-3. Ostatní soubory projektu, zejména manifest.webmanifest, exchange-rates.json, workflow a ikony, ponechte beze změny.
-4. Po nasazení ověřte web a nainstalovanou PWA na iPhonu.
+app.js je přiložen jako úplný soubor verze 1.6.0, ale proti předchozímu balíčku se nemění.
+Ostatní soubory ponechte beze změny.
 
-GitHub popisek: v1.6.0 Vlastní pořadí dlaždic a položek
+GitHub popisek: v1.6.0 Oprava šipek u dlaždic
