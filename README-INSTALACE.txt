@@ -1,18 +1,11 @@
-MyLife Manager v1.7.1
+MyLife Manager v1.7.1 - mezera pod tlačítkem Upravit pořadí
 
-Výchozí verze: 1.7.0
-Nová verze: 1.7.1
-Změněné soubory: app.js, index.html, service-worker.js
-Soubor styles.css je přiložen kompletní, jeho obsah se proti poslední variantě nemění.
+Upraveno:
+- mezi řádkem Moje sekce / Upravit pořadí a první řadou dlaždic je větší mezera,
+- ostatní funkce verze 1.7.1 zůstávají beze změny,
+- PWA cache mylife-v1.7.1-2.
 
-Změny:
-- datum v grafu se zobrazuje jako 1.12.2026 bez mezer,
-- zachováno otočení data o 90 stupňů,
-- doplněna verze 1.7.1 do historie Co je nového,
-- aktualizovány odkazy na app.js a styles.css,
-- PWA cache zvýšena na mylife-v1.7.1-1.
+Na GitHubu nahraďte index.html, styles.css a service-worker.js.
+app.js je přiložen kompletní, ale proti předchozí verzi 1.7.1 se nemění.
 
-Na GitHubu nahraďte app.js, index.html, styles.css a service-worker.js.
-Ostatní soubory ponechte beze změny.
-
-GitHub popisek: v1.7.1 Datum grafu bez mezer
+GitHub popisek: v1.7.1 Mezera pod úpravou pořadí
