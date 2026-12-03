@@ -1,12 +1,12 @@
 'use strict';
 
-const CACHE_VERSION = 'mylife-v1.5.4-1';
+const CACHE_VERSION = 'mylife-v1.6.0-1';
 const APP_SHELL = [
   './',
   './index.html',
   './app.js',
   './styles.css',
-  './manifest.json',
+  './manifest.webmanifest',
   './exchange-rates.json',
   './icons/sections/checks.png'
 ];
