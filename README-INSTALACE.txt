@@ -1,10 +1,11 @@
-MyLife Manager v1.8.2 – kompletně sbalená záložka Aplikace
+MyLife Manager v1.8.2 – zachování otevřeného panelu
 
-Ve výchozím stavu jsou sbalené panely Souhrn majetku, Nastavení termínů, Správa číselníků, Zamčení aplikace, Zálohy, Co je nového a Informace o aplikaci.
-
-Datové schéma: 14 beze změny
-PWA cache: mylife-v1.8.2-2
+Opraveno:
+- po stisknutí Aktualizovat kurzy zůstane otevřený panel Souhrn majetku rozbalený,
+- při překreslení obrazovky se obnoví všechny panely, které byly před aktualizací otevřené,
+- verze zůstává 1.8.2,
+- PWA cache mylife-v1.8.2-3.
 
 Na GitHubu nahraďte app.js, index.html, styles.css a service-worker.js.
 
-GitHub popisek: v1.8.2 Sbalené panely Aplikace
+GitHub popisek: v1.8.2 Zachování otevřeného panelu
