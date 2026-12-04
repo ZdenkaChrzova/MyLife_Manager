@@ -2,8 +2,12 @@ name: Update CNB exchange rates
 
 on:
   schedule:
-    # 14:10 UTC = 15:10 CET / 16:10 CEST, after the CNB daily publication.
+    # GitHub Actions uses UTC.
+    # First attempt: 15:10 CET / 16:10 CEST.
     - cron: '10 14 * * 1-5'
+    # Safety retry: 17:10 CET / 18:10 CEST.
+    # If the JSON is already current, no new commit is created.
+    - cron: '10 16 * * 1-5'
   workflow_dispatch:
 
 permissions:
@@ -89,8 +93,9 @@ jobs:
           if len(valid_dates) != 1:
               raise RuntimeError(f'Inconsistent validFor dates: {sorted(valid_dates)}')
 
+          valid_for = next(iter(valid_dates))
           normalized.append({
-              'validFor': next(iter(valid_dates)),
+              'validFor': valid_for,
               'amount': 1,
               'currencyCode': 'CZK',
               'rate': 1,
@@ -104,7 +109,11 @@ jobs:
 
           target = 'exchange-rates.json'
           directory = os.path.dirname(target) or '.'
-          fd, temporary = tempfile.mkstemp(prefix='.exchange-rates-', suffix='.json', dir=directory)
+          fd, temporary = tempfile.mkstemp(
+              prefix='.exchange-rates-',
+              suffix='.json',
+              dir=directory,
+          )
           try:
               with os.fdopen(fd, 'w', encoding='utf-8') as file:
                   json.dump(output, file, ensure_ascii=False, indent=2)
@@ -114,7 +123,7 @@ jobs:
               if os.path.exists(temporary):
                   os.remove(temporary)
 
-          print(f'Prepared {len(normalized)} rates valid for {next(iter(valid_dates))}.')
+          print(f'Prepared {len(normalized)} rates valid for {valid_for}.')
           PY
 
       - name: Verify generated JSON
