@@ -1,11 +1,25 @@
-MyLife Manager v1.8.2 – zachování otevřeného panelu
+MyLife Manager v1.8.4 – mobilní aktualizační protokol
 
-Opraveno:
-- po stisknutí Aktualizovat kurzy zůstane otevřený panel Souhrn majetku rozbalený,
-- při překreslení obrazovky se obnoví všechny panely, které byly před aktualizací otevřené,
-- verze zůstává 1.8.2,
-- PWA cache mylife-v1.8.2-3.
+Oprava:
+- verzovaná registrace service workeru,
+- automatická kontrola nové verze při každém otevření aplikace,
+- jednorázové obnovení po převzetí nové verze,
+- verzované odkazy na app.js, styles.css a manifest,
+- nová PWA cache mylife-v1.8.4-1.
 
-Na GitHubu nahraďte app.js, index.html, styles.css a service-worker.js.
+Aktualizační protokol pro každou další verzi:
+1. Zvýšit VERSION v app.js.
+2. Doplnit historii a Co je nového.
+3. Zvýšit verze app.js, styles.css, manifestu a service workeru.
+4. Změnit CACHE_VERSION.
+5. Ověřit registration.update(), skipWaiting() a clients.claim().
+6. Ověřit automatické Co je nového ve webové i mobilní PWA.
 
-GitHub popisek: v1.8.2 Zachování otevřeného panelu
+Na GitHubu nahraďte:
+- app.js
+- index.html
+- styles.css
+- service-worker.js
+- manifest.webmanifest
+
+GitHub popisek: v1.8.4 Mobilní aktualizační protokol
