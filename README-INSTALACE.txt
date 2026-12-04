@@ -1,25 +1,27 @@
-MyLife Manager v1.8.8 – přesnější označení fotografování
+MyLife Manager v1.8.9 – PDF přílohy u záznamů
 
-Změna:
-- tlačítko Vyfotit / skenovat bylo přejmenováno na Vyfotit,
-- označení nyní přesně odpovídá otevření fotoaparátu,
-- tlačítko Vybrat obrázky zůstává beze změny.
+Novinky:
+- nové tlačítko Přidat PDF,
+- výběr PDF ze Souborů, například po skenování v aplikaci Náhled,
+- název, velikost, otevření a odstranění PDF,
+- maximální velikost jednoho PDF 20 MB,
+- společný limit 3 příloh na jeden záznam, obrázky a PDF dohromady,
+- PDF se ukládá do IndexedDB bez úprav a komprese,
+- úplná JSON záloha obsahuje obrázky i PDF a umí je obnovit.
 
 Zachováno:
-- volný ořez s osmi táhly,
-- přiblížení a otočení před uložením,
+- vyfotografování a výběr obrázků,
+- volný ořez, otočení a přiblížení,
 - celoobrazovkový prohlížeč obrázků,
-- až 3 obrázky u záznamu,
-- IndexedDB a úplná JSON záloha obrázků,
-- všechna data a funkce verze 1.8.7.
+- všechna stávající data a funkce verze 1.8.8.
 
 Mobilní aktualizační protokol:
-- VERSION 1.8.8,
-- app.js, styles.css, manifest a service worker používají ?v=1.8.8,
-- PWA cache mylife-v1.8.8-1,
+- VERSION 1.8.9,
+- app.js, styles.css, manifest a service worker používají ?v=1.8.9,
+- PWA cache mylife-v1.8.9-1,
 - zachovány registration.update(), skipWaiting() a clients.claim(),
 - aktualizováno Co je nového a historie verzí.
 
 Na GitHubu nahraďte: app.js, index.html, styles.css, service-worker.js a manifest.webmanifest.
 
-GitHub popisek: v1.8.8 Přesnější označení fotografování
+GitHub popisek: v1.8.9 PDF přílohy u záznamů
