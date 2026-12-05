@@ -1,25 +1,29 @@
-MyLife Manager v1.8.10 – datum vydání dokladu
+MyLife Manager v1.8.11 – kompaktní přehled a karty
 
-Novinka:
-- do formuláře Doklady přidáno pole Datum vydání,
-- pole je umístěno bezprostředně nad Platnost do,
-- datum používá stejný systémový kalendář a formát jako ostatní data.
+Novinky:
+- hlavní dlaždice Můj přehled aktiv je nižší a kompaktnější,
+- čtyři souhrnné poddlaždice jsou poměrově nižší,
+- pod souhrnem je odkaz Zobrazit všechny položky,
+- přidána obrazovka se všemi aktivními položkami napříč sekcemi,
+- všechny karty položek se otevírají klepnutím na celou kartu,
+- samostatné tlačítko Otevřít bylo odstraněno,
+- karty lze otevřít také klávesami Enter nebo mezerník.
 
 Zachováno:
-- z detailu dokladů odstraněny technické položky Zahrnout do aktiv, Typ a Název,
-- staré pole includeFinance se z osobních dokladů při načtení odstraní,
-- stávající doklady zůstávají zachované,
+- uživatelské pořadí sekcí a položek,
+- datum vydání a opravený detail dokladů,
 - obrázky, volný ořez a celoobrazovkový prohlížeč,
 - PDF přílohy a úplná JSON záloha,
-- všechna data a funkce verze 1.8.9.
+- finanční souhrny, grafy a kurzy ČNB,
+- všechna data a funkce verze 1.8.10.
 
 Mobilní aktualizační protokol:
-- VERSION 1.8.10,
-- app.js, styles.css, manifest a service worker používají ?v=1.8.10,
-- PWA cache mylife-v1.8.10-1,
+- VERSION 1.8.11,
+- app.js, styles.css, manifest a service worker používají ?v=1.8.11,
+- PWA cache mylife-v1.8.11-1,
 - zachovány registration.update(), skipWaiting() a clients.claim(),
 - aktualizováno Co je nového a historie verzí.
 
 Na GitHubu nahraďte: app.js, index.html, styles.css, service-worker.js a manifest.webmanifest.
 
-GitHub popisek: v1.8.10 Datum vydání dokladu
+GitHub popisek: v1.8.11 Kompaktní přehled a karty
