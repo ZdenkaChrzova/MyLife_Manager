@@ -1,3 +1,3 @@
-#### MyLife Manager 1.3.27
+### Správa nemovitostí 1.4.0
 
-Do importního číselníku pojišťovacích institucí doplněna Česká podnikatelská pojišťovna, a.s., Vienna Insurance Group (ČPP).
+Měsíční evidence plateb, upomínky a vyúčtování služeb s výpočtem přeplatku nebo nedoplatku.
