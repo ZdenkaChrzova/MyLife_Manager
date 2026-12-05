@@ -3,8 +3,9 @@ MyLife Manager v1.8.11 – kompaktní přehled a karty
 Novinky:
 - hlavní dlaždice Můj přehled aktiv je nižší a kompaktnější,
 - čtyři souhrnné poddlaždice jsou poměrově nižší,
-- pod souhrnem je odkaz Zobrazit všechny položky,
-- přidána obrazovka se všemi aktivními položkami napříč sekcemi,
+- poddlaždice s počtem položek otevírá seznam všech aktivních položek,
+- poddlaždice neúplných otevírá pouze záznamy s chybějícími povinnými údaji,
+- samostatné tlačítko Zobrazit všechny položky není přidáno,
 - všechny karty položek se otevírají klepnutím na celou kartu,
 - samostatné tlačítko Otevřít bylo odstraněno,
 - karty lze otevřít také klávesami Enter nebo mezerník.
