@@ -1,3 +1,3 @@
-### Správa nemovitostí 1.4.0
+### Správa nemovitostí 1.4.1
 
-Měsíční evidence plateb, upomínky a vyúčtování služeb s výpočtem přeplatku nebo nedoplatku.
+Opravený instalační balíček a spolehlivější aktualizace mobilní PWA.

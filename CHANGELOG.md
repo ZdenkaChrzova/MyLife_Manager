@@ -1,10 +1,7 @@
 ### Historie verzí
 
-#### 1.4.0
-- Měsíční předpisy nájemného a záloh na služby.
-- Evidence úplných i částečných úhrad.
-- Automatické stavy plateb a upozornění na platby po splatnosti.
-- Příprava a kopírování textu upomínky.
-- Vyúčtování služeb s výpočtem přeplatku nebo nedoplatku.
-- Hromadné vytvoření předpisů za vybrané období.
-- Rozšířená JSON záloha o platby, upomínky a vyúčtování.
+#### 1.4.1
+- Soubory jsou v instalačním ZIPu přímo v kořeni, bez nadřazené složky.
+- CSS, JavaScript a manifest používají verzované odkazy.
+- Registrace service workeru používá číslo verze v URL.
+- Cache service workeru byla zvýšena na v1.4.1.
