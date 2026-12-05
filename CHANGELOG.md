@@ -1,10 +1,8 @@
-### Historie verzí
-
-#### 1.4.0
-- Měsíční předpisy nájemného a záloh na služby.
-- Evidence úplných i částečných úhrad.
-- Automatické stavy plateb a upozornění na platby po splatnosti.
-- Příprava a kopírování textu upomínky.
-- Vyúčtování služeb s výpočtem přeplatku nebo nedoplatku.
-- Hromadné vytvoření předpisů za vybrané období.
-- Rozšířená JSON záloha o platby, upomínky a vyúčtování.
+# Přehled změn
+## 1.3.20
+- tlačítko Aktualizovat kurzy
+- načtení aktuálních kurzů z denního API ČNB
+- kurz ukládán a zobrazován za jednu jednotku měny
+- kurzy a finanční souhrny na dvě desetinná místa
+- vazby na Banky a účty, Investice a spoření, Hypotéky a úvěry a započítávané Pojištění
+- při chybě zůstanou poslední uložené kurzy
