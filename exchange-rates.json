@@ -1,192 +1,192 @@
 {
   "rates": [
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "AUD",
-      "rate": 14.849
+      "rate": 14.81
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "BRL",
-      "rate": 3.918
+      "rate": 3.948
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "CNY",
-      "rate": 3.383
+      "rate": 3.365
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "DKK",
-      "rate": 3.276
+      "rate": 3.271
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "EUR",
-      "rate": 24.485
+      "rate": 24.45
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 100,
       "currencyCode": "PHP",
-      "rate": 35.175
+      "rate": 35.005
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "HKD",
-      "rate": 2.883
+      "rate": 2.869
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 100,
       "currencyCode": "INR",
-      "rate": 24.397
+      "rate": 24.282
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1000,
       "currencyCode": "IDR",
-      "rate": 1.229
+      "rate": 1.223
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 100,
       "currencyCode": "ISK",
-      "rate": 17.872
+      "rate": 17.873
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "ILS",
-      "rate": 6.91
+      "rate": 6.856
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 100,
       "currencyCode": "JPY",
-      "rate": 14.055
+      "rate": 13.935
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "ZAR",
-      "rate": 1.296
+      "rate": 1.292
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "CAD",
-      "rate": 15.83
+      "rate": 15.777
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 100,
       "currencyCode": "KRW",
-      "rate": 1.711
+      "rate": 1.702
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 100,
       "currencyCode": "HUF",
-      "rate": 6.64
+      "rate": 6.644
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "MYR",
-      "rate": 5.45
+      "rate": 5.434
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "MXN",
       "rate": 1.135
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "XDR",
-      "rate": 30.216
+      "rate": 30.025
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "NOK",
-      "rate": 2.288
+      "rate": 2.283
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "NZD",
-      "rate": 12.201
+      "rate": 12.199
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "PLN",
-      "rate": 5.505
+      "rate": 5.496
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "RON",
-      "rate": 4.576
+      "rate": 4.57
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "SGD",
-      "rate": 17.454
+      "rate": 17.379
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "SEK",
-      "rate": 2.18
+      "rate": 2.175
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "CHF",
-      "rate": 26.395
+      "rate": 26.281
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 100,
       "currencyCode": "THB",
-      "rate": 66.677
+      "rate": 66.282
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 100,
       "currencyCode": "TRY",
-      "rate": 44.241
+      "rate": 43.977
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "USD",
-      "rate": 22.577
+      "rate": 22.46
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "GBP",
-      "rate": 29.326
+      "rate": 29.31
     },
     {
-      "validFor": "2026-12-08",
+      "validFor": "2026-12-09",
       "amount": 1,
       "currencyCode": "CZK",
       "rate": 1
     }
   ],
   "source": "CNB",
-  "generatedAt": "2026-12-09T01:50:21+00:00"
+  "generatedAt": "2026-12-10T05:00:15+00:00"
 }
